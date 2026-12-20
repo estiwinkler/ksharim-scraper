@@ -15930,3 +15930,99 @@ Call log:
 [2026-12-19 11:29:50] סה"כ: 0/4 | טעויות: 0
 [2026-12-19 11:29:50] מקור: unknown
 [2026-12-19 11:29:50] ✅ הושלם!
+[2026-12-20 11:38:56] ==================================================
+[2026-12-20 11:38:56] סריקה: 2026-12-20
+[2026-12-20 11:39:00]   מכניס שם למשחק...
+[2026-12-20 11:39:31]   שם/התחלה: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text('אפשר להתחיל לשחק'), button:has-text('התחל'), button:has-text('המשך')").first
+    - locator resolved to <button tabindex="0" type="button" class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary submit-button css-ghr9bt">אפשר להתחיל לשחק</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="MuiTypography-root MuiTypography-body1 css-vvdltt">…</div> from <div role="presentation" class="MuiModal-root css-1sucic7" aria-labelledby="help-modal-title" aria-describedby="help-modal-description">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="MuiTypography-root MuiTypography-body1 css-vvdltt">…</div> from <div role="presentation" class="MuiModal-root css-1sucic7" aria-labelledby="help-modal-title" aria-describedby="help-modal-description">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    58 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div class="MuiTypography-root MuiTypography-body1 css-vvdltt">…</div> from <div role="presentation" class="MuiModal-root css-1sucic7" aria-labelledby="help-modal-title" aria-describedby="help-modal-description">…</div> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+[2026-12-20 11:39:31]   סגר חלון הוראות
+[2026-12-20 11:39:32]   פופאפים טופלו
+[2026-12-20 11:39:35] נמצאו 16 מילים: אבנר, פיכול, ישי, פרץ, עמרם, יואב, כלאב, זרח, חזקיהו, בנימין, עשיו, אברהם, יעקב, דוד, סיסרא, יצחק
+[2026-12-20 11:39:35] מתחיל לפתור...
+[2026-12-20 11:39:35] 
+--- ניסיון 1 | נפתרו: 0/4 | טעויות: 0/4 ---
+[2026-12-20 11:39:36] שגיאת Groq: HTTP Error 403: Forbidden → עובר למצב ניחושים אוטומטי
+[2026-12-20 11:39:36] 
+--- ניסיון 2 | נפתרו: 0/4 | טעויות: 4/4 ---
+[2026-12-20 11:39:36] ⚠️ הגענו ל-4 טעויות → מבזבז ניחושים לחשיפת פתרון...
+[2026-12-20 11:39:36]   ניחוש מבזבז 1: ['יצחק', 'פרץ', 'פיכול', 'יעקב']
+[2026-12-20 11:41:40]   ניחוש מבזבז 2: ['אבנר', 'ישי', 'יואב', 'עשיו']
+[2026-12-20 11:43:44]   ניחוש מבזבז 3: ['כלאב', 'עמרם', 'בנימין', 'חזקיהו']
+[2026-12-20 11:45:48]   ניחוש מבזבז 4: ['זרח', 'אברהם', 'סיסרא', 'דוד']
+[2026-12-20 11:47:52]   ניחוש מבזבז 5: ['יצחק', 'פרץ', 'פיכול', 'יעקב']
+[2026-12-20 11:50:02]   לא נמצא כפתור הצגת תוצאות, ממתין לטעינה...
+[2026-12-20 11:50:06]   צילום מסך נשמר: data/debug_2026-12-20.png
+[2026-12-20 11:50:06]   HTML נשמר: data/debug_2026-12-20.html
+[2026-12-20 11:50:06]   טקסט גולמי:
+קשרים בריבוע
+משחק חשיבה יומי
+
+מצאו 4 קבוצות של 4 מילים קשורות
+לכבוד חנוכה – משחק בכל יום א'-ו' בשעה 00:00, השבוע בלבד!
+
+אבנר
+פיכול
+ישי
+פרץ
+עמרם
+יואב
+כלאב
+זרח
+חזקיהו
+בנימין
+עשיו
+אברהם
+יעקב
+דוד
+סיסרא
+יצחק
+ניחושים שנותרו:
+ערבב
+בטל בחירה
+בדיקה
+
+© 2026 כל הזכויות שמורות
+
+מצאתם טעות? דווחו לנו
+ברוכים הבאים!
+
+אנא הכניסו את שמכם כדי להתחיל לשחק
+
+שם
+שם
+אפשר להתחיל לשחק
+[2026-12-20 11:50:08]   מנסה גישה חלופית לאיסוף פתרון...
+[2026-12-20 11:50:08]   נאספו 0 קבוצות מהמסך
+[2026-12-20 11:50:08]   נוספה רשומה חדשה ליום 2026-12-20
+[2026-12-20 11:50:08] ✅ JSON נשמר - סה"כ 194 ימים במאגר
+[2026-12-20 11:50:08] ✅ Excel נשמר - נוספו 0 קבוצות
+[2026-12-20 11:50:08] ==================================================
+[2026-12-20 11:50:08] 📋 תוצאות סופיות:
+[2026-12-20 11:50:08] סה"כ: 0/4 | טעויות: 5
+[2026-12-20 11:50:08] מקור: screen_after_fail
+[2026-12-20 11:50:08] ✅ הושלם!
